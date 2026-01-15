@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>给你的信</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio id="bgm" src="bgm.mp3" loop></audio>
+
+    <div id="particles-js"></div>
+
+    <div class="container">
+        <div id="scene-1" class="scene active">
+            <div class="character-box">
+                <img src="character.png" alt="角色" class="character breathing">
+                <div class="heart-pop">❤️</div>
+            </div>
+            <p class="typewriter">嘿，等你好久了...</p>
+            <p class="hint">（轻触他，看看他藏了什么）</p>
+        </div>
+
+        <div id="scene-2" class="scene">
+            <div class="letter-wrapper">
+                <img src="letter.jpg" alt="道歉信" class="letter-img">
+            </div>
+            
+            <div class="button-group">
+                <button id="btn-yes" class="btn">原谅你啦</button>
+                <button id="btn-no" class="btn">才不要</button>
+            </div>
+        </div>
+
+        <div id="scene-3" class="scene">
+            <h2 class="final-text">谢谢你的大人有大量 ✨</h2>
+            <div class="days-counter">
+                我们已经相识 <span id="days">21</span> 天了
+            </div>
+            <p class="footer-msg">接下来的日子，也请多多指教</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
